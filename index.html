@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J3 Management Services · ERP & Data Migration</title>
+<meta name="description" content="J3 Management Services, Chennai: ERP set-up and data migration that stops money leaks. Try our five live demos: manufacturing, HR and payroll, trading, restaurant and retail.">
+<meta property="og:title" content="J3 Management Services · ERP & Data Migration">
+<meta property="og:description" content="Stop losing money you never knew you were losing. Try our live demos for manufacturing, HR and payroll, trading, restaurant and retail.">
+<meta property="og:image" content="https://j3management.github.io/img/og.jpg">
+<meta property="og:url" content="https://j3management.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE plain words a shop owner or officer understands on first read; calm, assured, specific
+   IDEA your business is losing small amounts of money every day; one system finds and stops it
+   PICTURE real screens from a working sample business, framed like a browser window
+   COLOUR always light: cream #fbfaf7, navy #13294b for trust, green #1a7f52 for action and savings, pale green bands, rust only for leaks, gold only in the logo
+   TYPE Fraunces for headings (elegant), Inter for text (clear)
+   LAYOUT generous space, few borders; hero text over a wide product screen */
+:root{color-scheme:light;--bg:#fbfaf7;--paper:#ffffff;--ink:#16202e;--mute:#55606f;--navy:#13294b;--deep:#13294b;--green:#1a7f52;--green-d:#146a44;--gold:#a87a22;--soft:#eef5ef;--rule:#e2e4dc;--up:#1a7f52;--rust:#b4441c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--navy)}
+img{display:block;max-width:100%;height:auto}
+.band{padding:clamp(56px,8vw,112px) max(6vw,18px)}
+.wrap{max-width:1120px;margin:0 auto}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,70px);max-width:16ch}
+h2{font-size:clamp(30px,3.8vw,44px);max-width:22ch}
+h3{font-size:18px;font-weight:600;margin:0 0 6px}
+p{margin:0 0 14px;max-width:62ch}
+.lead{font-size:clamp(18px,1.6vw,20px);color:var(--mute);margin-top:20px}
+.eyebrow{font-size:14px;font-weight:600;color:var(--green);margin-bottom:14px;letter-spacing:.02em}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(6vw,18px);max-width:none}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);line-height:1.2}
+.logo b{display:block;font-size:15.5px;font-weight:600}
+.logo small{display:block;font-size:12.5px;color:var(--mute)}
+.mark{width:38px;height:38px;flex:none}
+.links{display:flex;gap:28px}
+.links a{color:var(--ink);text-decoration:none;font-size:15px}
+.links a:hover{color:var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:99px;background:var(--green);color:#fff;text-decoration:none;font-weight:600;font-size:15.5px;border:1px solid var(--green)}
+.btn:not(.line):hover{background:var(--green-d);border-color:var(--green-d)}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--rule)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.hero{padding-top:clamp(36px,6vw,80px);text-align:center}
+.hero h1,.hero .lead{margin-inline:auto}
+.hero .lead{max-width:60ch}
+.hero .acts,.trust{justify-content:center}
+.trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;font-size:14px;color:var(--mute)}
+.trust span::before{content:"✓";color:var(--up);font-weight:700;margin-right:7px}
+.screen{background:var(--paper);border:1px solid var(--rule);border-radius:16px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(19,41,75,.5)}
+.screen .bar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#f3f2ee;border-bottom:1px solid var(--rule)}
+.screen .bar i{width:10px;height:10px;border-radius:50%;background:var(--rule)}
+.screen .bar span{margin-left:10px;font-size:12px;color:var(--mute)}
+.hero .screen{margin:clamp(40px,6vw,64px) auto 0;max-width:1080px}
+.cap{text-align:center;font-size:13.5px;color:var(--mute);margin:14px auto 0}
+.soft{background:var(--soft)}
+.split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,80px);align-items:start}
+.leaks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.leak{background:var(--paper);border:1px solid var(--rule);border-radius:18px;padding:22px}
+.leak .q{font-size:13.5px;font-weight:600;color:var(--rust);margin-bottom:6px}
+.leak p{color:var(--mute);font-size:15.5px;margin:0}
+.leak b{color:var(--ink);font-weight:600}
+.law{margin-top:20px;display:flex;gap:16px;align-items:flex-start;background:var(--deep);color:#fff;border-radius:18px;padding:22px 24px}
+.law .ic{flex:none;width:40px;height:40px;border-radius:12px;background:#1a7f52;color:#fff;display:grid;place-items:center;font-weight:700}
+.law p{margin:0;color:#c6d1e4;font-size:15.5px;max-width:none}
+.law b{color:#fff}
+.shot-wide{margin-top:36px}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:center;margin-top:8px}
+.ba>div{background:var(--paper);border:1px solid var(--rule);border-radius:18px;padding:20px}
+.ba h3{font-size:14px;color:var(--mute);font-weight:600;margin-bottom:10px}
+.ba ul{margin:0;padding:0;list-style:none;font-size:15.5px}
+.ba li{padding:5px 0}
+.ba .after{background:var(--deep);border-color:var(--deep);color:#fff}
+.ba .after h3{color:#8fe0b5}
+.arrow{font-size:26px;color:var(--green)}
+.see{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;margin-top:48px}
+.see+.see{margin-top:56px}
+.see.flip>.screen{order:2}
+.see h3{font-family:Fraunces,serif;font-weight:400;font-size:26px;line-height:1.2;margin-bottom:10px}
+.see p{color:var(--mute)}
+.ticks{list-style:none;padding:0;margin:14px 0 0;font-size:15.5px}
+.ticks li{padding:4px 0 4px 26px;position:relative}
+.ticks li::before{content:"✓";position:absolute;left:0;color:var(--up);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3vw,40px) clamp(22px,4vw,48px);margin-top:48px}
+.grid p{color:var(--mute);font-size:16px;margin:0}
+.who{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.who span{background:var(--paper);border:1px solid var(--rule);border-radius:99px;padding:9px 18px;font-size:15.5px}
+.stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:44px}
+.story{background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:clamp(22px,3vw,30px);display:flex;flex-direction:column}
+.story .ind{font-size:13.5px;font-weight:600;color:var(--green);margin-bottom:8px}
+.story h3{font-family:Fraunces,serif;font-weight:400;font-size:23px;line-height:1.2;margin-bottom:14px}
+.story dl{margin:0;display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:8px 12px;font-size:15.5px}
+.story dt{color:var(--mute)}.story dd{margin:0}
+.story .res{margin-top:auto;padding-top:16px}
+.story .res div{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:15px}
+.story .res b{color:var(--up)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,36px);margin-top:48px}
+.steps div{border-top:1px solid var(--ink);padding-top:18px}
+.steps p{color:var(--mute);font-size:16px;margin:0}
+.num{font-family:Fraunces,serif;color:var(--green);font-size:22px;display:block;margin-bottom:10px}
+.person{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,40px);align-items:start;margin-top:40px;background:var(--paper);border:1px solid var(--rule);border-radius:24px;padding:clamp(24px,4vw,40px)}
+.avatar{width:104px;height:104px;border-radius:28px;background:var(--deep);color:#fff;display:grid;place-items:center;font-family:Fraunces,serif;font-size:38px;position:relative}
+.avatar::after{content:"";position:absolute;left:34px;right:34px;bottom:20px;height:3px;border-radius:2px;background:#e2b660}
+.person h3{font-family:Fraunces,serif;font-weight:400;font-size:28px;margin:0}
+.person .role{color:var(--green);font-weight:600;font-size:14.5px;margin:4px 0 14px}
+.person p{color:var(--mute)}
+.person .acts{margin-top:18px}
+.points{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.points p{color:var(--mute);margin:0;font-size:15.5px}
+details{border-bottom:1px solid var(--rule);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--green);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--mute)}
+.cta{background:var(--deep);color:#fff;border-radius:28px;padding:clamp(32px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.cta h2{color:#fff}
+.cta p{color:#c6d1e4}
+.cta .btn{background:#1a7f52;border-color:#1a7f52;color:#fff}
+.cta .btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.card{font-size:16px}
+.card div{display:grid;grid-template-columns:5em minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.card div:last-child{border:0}
+.card span{color:#9fb0cc}
+.card a{color:#fff}
+footer{padding:28px max(6vw,18px) 40px;font-size:13.5px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.demos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px}
+.demo{background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;text-align:left;font:inherit;color:inherit;cursor:pointer;transition:transform .15s,box-shadow .15s,border-color .15s}
+.demo:hover,.demo:focus-visible{transform:translateY(-3px);box-shadow:0 18px 36px -18px rgba(19,41,75,.35);border-color:var(--green);outline:none}
+.demo .ic{width:48px;height:48px;border-radius:14px;background:var(--soft);display:grid;place-items:center;font-size:24px}
+.demo h3{font-family:Fraunces,serif;font-weight:400;font-size:24px;line-height:1.2;margin:4px 0 0}
+.demo .co{font-size:14px;color:var(--mute);margin-top:-4px}
+.demo ul{list-style:none;padding:0;margin:4px 0 0;font-size:15px;flex:1}
+.demo li{padding:3px 0 3px 24px;position:relative}
+.demo li::before{content:"✓";position:absolute;left:0;color:var(--up);font-weight:700}
+.demo .try{background:var(--soft);border-radius:12px;padding:10px 12px;font-size:14px}
+.demo .try b{color:var(--green)}
+.demo .go{align-self:flex-start;margin-top:4px;background:var(--green);color:#fff;border-radius:99px;padding:10px 20px;font-weight:600;font-size:15px}
+.demo:hover .go{background:var(--green-d)}
+.demo.busy{opacity:.65;pointer-events:none}
+.demo.busy .go::after{content:" …"}
+.demo.next{background:var(--deep);border-color:var(--deep);color:#fff;cursor:default}
+.demo.next:hover{transform:none;box-shadow:none}
+.demo.next p{color:#c6d1e4;flex:1}
+.demo.next .ic{background:rgba(255,255,255,.12)}
+.demo.next .go{background:#1a7f52;text-decoration:none}
+.demo-note{font-size:14px;color:var(--mute);margin-top:22px}
+.demo-err{display:none;background:#fdecea;color:#8a1c12;border-radius:12px;padding:12px 16px;margin-top:20px}
+@media(max-width:980px){.demos,.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.demos,.grid.four{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:980px){.links{display:none}.grid,.leaks{grid-template-columns:repeat(2,minmax(0,1fr))}.steps,.points{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.split,.cta,.see{grid-template-columns:minmax(0,1fr)}.see.flip>.screen{order:0}.stories{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.grid,.steps,.leaks,.points{grid-template-columns:minmax(0,1fr)}.ba{grid-template-columns:minmax(0,1fr)}.arrow{justify-self:center;transform:rotate(90deg)}.story dl{grid-template-columns:minmax(0,1fr);gap:0}.story dd{margin-bottom:8px}.nav-cta{display:none}.person{grid-template-columns:minmax(0,1fr)}.avatar{width:80px;height:80px;font-size:30px}.avatar::after{left:26px;right:26px;bottom:15px}.screen .bar span{display:none}}
+@media(prefers-reduced-motion:no-preference){.hero .screen{animation:rise .7s .15s ease both}@keyframes rise{from{opacity:0;transform:translateY(14px)}}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+ <a class="logo" href="#top"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#13294b"/><text x="20" y="25.5" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="18" fill="#fff">J3</text><rect x="13" y="29.5" width="14" height="2" rx="1" fill="#e2b660"/></svg><span><b>J3 Management Services</b><small>Business software &amp; data migration</small></span></a>
+ <div class="links"><a href="#leaks">Money leaks</a><a href="#see">See it working</a><a href="#demos">Live demos</a><a href="#work">Our work</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div>
+ <a class="btn nav-cta" href="#contact">Talk to us</a>
+</div></nav>
+
+<header class="band" id="top" style="padding-top:0">
+ <div class="wrap hero">
+  <div class="eyebrow">ERP and data migration · Chennai</div>
+  <h1>Stop losing money you never knew you were losing.</h1>
+  <p class="lead">Goods that go out without a bill. Discounts nobody approved. Payments nobody chased. We set up one simple system for billing, GST, stock and purchase that catches all of this, every day. We bring in your old records and train your staff.</p>
+  <div class="acts"><a class="btn" href="#demos">Try a live demo</a><a class="btn line" href="#contact">Book a free visit</a></div>
+  <div class="trust"><span>No yearly licence fee</span><span>Your old records moved safely</span><span>Training in your staff's language</span></div>
+  <figure style="margin:0">
+   <div class="screen"><div class="bar"><i></i><i></i><i></i><span>Owner dashboard</span></div><img src="img/dashboard.webp" width="1600" height="1028" alt="Owner dashboard showing sales this month, money to collect, supplier bills, stock value, a panel of money leaks, and a six-month sales chart"></div>
+   <figcaption class="cap">A real screen from our working demo. Sample business, sample figures.</figcaption>
+  </figure>
+ </div>
+</header>
+
+<section class="band soft" id="leaks">
+ <div class="wrap">
+  <div class="eyebrow">Where money leaks</div>
+  <h2>Small gaps, every day, add up to real money.</h2>
+  <p class="lead">Most businesses don't lose money in one big mistake. They lose it in small gaps between sales, stores and accounts that nobody has time to check. The system checks them for you.</p>
+  <div class="leaks">
+   <div class="leak"><div class="q">Goods sent, never billed</div><p>A delivery goes out and the invoice is forgotten. <b>The system lists every delivery still waiting for a bill.</b></p></div>
+   <div class="leak"><div class="q">Discounts nobody approved</div><p>Staff give extra discounts to close a sale. <b>Discounts above your limit need your approval.</b></p></div>
+   <div class="leak"><div class="q">Selling below cost</div><p>Prices stay the same while raw material costs go up. <b>You see every sale made below cost.</b></p></div>
+   <div class="leak"><div class="q">Payments nobody chased</div><p>Customer dues slip past 30, 60, 90 days. <b>Overdue bills are listed by how late they are.</b></p></div>
+   <div class="leak"><div class="q">Stock that disappears</div><p>Counts in the godown never match the books. <b>Every movement is recorded, with who did it.</b></p></div>
+   <div class="leak"><div class="q">Bills changed later</div><p>An invoice is quietly edited or cancelled. <b>Every change is logged with name, date and time.</b></p></div>
+  </div>
+  <div class="law"><span class="ic">§</span><p><b>Required by law for companies.</b> Since April 2023, every company in India that keeps accounts in software must use one with an edit log (audit trail) that cannot be switched off. Every system we set up has it switched on from day one.</p></div>
+  <figure class="shot-wide" style="margin-inline:0;margin-bottom:0">
+   <div class="screen"><img src="img/leaks.webp" width="1400" height="218" alt="Leak check panel: delivered not yet billed ₹12,624, discounts given ₹1,512, sold below cost ₹816, credit notes issued ₹2,700, edit log on" loading="lazy"></div>
+   <figcaption class="cap">The leak check on the owner's dashboard. Each box opens the exact orders behind it.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap split">
+  <div>
+   <div class="eyebrow">What is ERP?</div>
+   <h2>All your business records, in one place.</h2>
+   <p class="lead">ERP is business software that connects your departments. When you make a sale, the stock reduces, the GST invoice is created and the payment is tracked, without anyone typing the same thing twice.</p>
+   <p class="lead">We use Odoo, used by businesses worldwide, with no yearly per-user licence fee.</p>
+  </div>
+  <div class="ba">
+   <div><h3>Before</h3><ul><li>Excel sheets</li><li>Notebooks and registers</li><li>A separate billing program</li><li>Numbers on WhatsApp</li></ul></div>
+   <span class="arrow" aria-hidden="true">→</span>
+   <div class="after"><h3>After</h3><ul><li>One system</li><li>One login per person</li><li>Every number up to date</li><li>Leaks caught every day</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band soft" id="see">
+ <div class="wrap">
+  <div class="eyebrow">See it working</div>
+  <h2>Real screens, not drawings.</h2>
+  <p class="lead">These are from our working demos. You can open them yourself just below, or we can walk you through one using examples from your business.</p>
+  <div class="see">
+   <div class="screen"><div class="bar"><i></i><i></i><i></i><span>GST invoice</span></div><img src="img/invoice.webp" width="1400" height="875" alt="A GST invoice for 300 corrugated boxes with CGST and SGST worked out automatically" loading="lazy"></div>
+   <div><h3>A GST bill in two clicks</h3><p>Confirm the order, send the goods, raise the bill. The system works out CGST, SGST or IGST and keeps track until the customer pays.</p><ul class="ticks"><li>Quotation, delivery and bill linked</li><li>Print or send on email and WhatsApp</li><li>E-invoice and e-way bill ready</li></ul></div>
+  </div>
+  <div class="see flip">
+   <div class="screen"><div class="bar"><i></i><i></i><i></i><span>Customers, dues and stock</span></div><img src="img/alerts.webp" width="1400" height="461" alt="Top customers with amounts they owe, overdue invoices with days late, and stock alerts for items below minimum" loading="lazy"></div>
+   <div><h3>Who owes you, and what to reorder</h3><p>Your top customers and what each one owes. Bills that are late, oldest first. Items running out, before they run out.</p><ul class="ticks"><li>Tap any line to see the details</li><li>Reorder from suppliers in one click</li><li>Same view on your phone</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="demos">
+ <div class="wrap">
+  <div class="eyebrow">Try it yourself</div>
+  <h2>Five live demos. Pick one and click around.</h2>
+  <p class="lead">Each one is a complete working system for a sample business, with a few months of realistic records. It opens already signed in. Nothing you change is real, so try anything.</p>
+  <div class="demo-err" id="demo-err" role="alert"></div>
+  <div class="demos" id="demo-grid"></div>
+  <p class="demo-note">All companies, people and figures in these demos are made up. The demos are reset every night. Works best on a laptop or tablet.</p>
+ </div>
+</section>
+
+<section class="band soft">
+ <div class="wrap">
+  <div class="eyebrow">What you get</div>
+  <h2>Everything a growing business needs, set up the way you work.</h2>
+  <div class="grid four">
+   <div><h3>Billing and GST</h3><p>Quotations, GST invoices and e-way bills in a few clicks. Payments tracked automatically.</p></div>
+   <div><h3>Stock</h3><p>Know exactly what is in each godown or shop, with alerts before you run out.</p></div>
+   <div><h3>Purchase</h3><p>Supplier orders, deliveries and bills, matched with each other so nothing is paid twice.</p></div>
+   <div><h3>Production and projects</h3><p>Track every order from raw material to finished product, or every site from start to handover.</p></div>
+   <div><h3>Staff and salary</h3><p>Attendance, leave and payroll worked out from the same records.</p></div>
+   <div><h3>Shop and restaurant billing</h3><p>Fast counter billing with barcodes, table-wise orders and a kitchen screen, linked to stock and accounts.</p></div>
+   <div><h3>Sales follow-ups</h3><p>Every enquiry, quotation and follow-up in one list, so no lead is forgotten when someone is busy or leaves.</p></div>
+   <div><h3>Moving your old data</h3><p>Customers, items, balances and history moved from your current system and checked before you switch.</p></div>
+  </div>
+  <div class="who"><span>Manufacturers</span><span>Traders and distributors</span><span>Shops and outlets</span><span>Food businesses</span><span>Contractors</span><span>Service companies</span></div>
+ </div>
+</section>
+
+<section class="band" id="work">
+ <div class="wrap">
+  <div class="eyebrow">Our work</div>
+  <h2>Businesses we have worked with.</h2>
+  <p class="lead">Client names are kept private. References are available on request.</p>
+  <div class="stories" id="stories"></div>
+ </div>
+</section>
+
+<section class="band soft" id="how">
+ <div class="wrap">
+  <div class="eyebrow">How it works</div>
+  <h2>Four steps, with a fixed price before we start.</h2>
+  <div class="steps">
+   <div><span class="num">1</span><h3>Free visit</h3><p>We spend time with your team, see how your business runs today and point out where money may be slipping.</p></div>
+   <div><span class="num">2</span><h3>Fixed plan and price</h3><p>You get a clear plan of what we will set up, with one fixed price.</p></div>
+   <div><span class="num">3</span><h3>Set up and move data</h3><p>We set up the system and bring in your records. You check everything before switching.</p></div>
+   <div><span class="num">4</span><h3>Train and support</h3><p>We train your staff and stay with you after you go live.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="team">
+ <div class="wrap">
+  <div class="eyebrow">Who you'll work with</div>
+  <h2>You deal with the people who build your system.</h2>
+  <div class="person">
+   <div class="avatar" aria-hidden="true">SJ</div>
+   <div>
+    <h3>Sanjana Jammigumpala</h3>
+    <div class="role">Director, J3 Management Services</div>
+    <p>Sanjana leads our software work, with hands-on Odoo projects for manufacturers, contractors, traders, food brands and support teams: setting up the system, building custom features and moving years of records from old software.</p>
+    <p>The biggest lesson from that work is simple: a system is only worth it if it shows the owner where money is going. That is what every J3 setup is built around.</p>
+    <div class="acts"><a class="btn line" href="https://www.linkedin.com/in/sanjana-jammigumpala/" target="_blank" rel="noopener">LinkedIn profile ↗</a></div>
+   </div>
+  </div>
+  <ul class="points">
+   <li><h3>No yearly licence fee</h3><p>Pay once for setup, and for support if you want it.</p></li>
+   <li><h3>Your data is safe</h3><p>We test the move on a copy first. Your old system stays until you are satisfied.</p></li>
+   <li><h3>Start small</h3><p>Begin with billing, stock and GST. Add more when you are ready.</p></li>
+   <li><h3>Indian business ready</h3><p>GST invoices, e-way bills, filing reports and the edit log built in.</p></li>
+  </ul>
+ </div>
+</section>
+
+<section class="band soft" id="faq">
+ <div class="wrap" style="max-width:820px">
+  <div class="eyebrow">Questions</div>
+  <h2>Common questions</h2>
+  <div style="margin-top:28px">
+   <details open><summary>We are a small business. Do we need this?</summary><p>If you spend time every week matching bills, stock and payments by hand, or you are not sure every delivery gets billed, yes. We start with only what you need, usually billing, stock and GST.</p></details>
+   <details><summary>What do you mean by money leaks?</summary><p>Small losses that nobody notices: goods sent without a bill, extra discounts, sales below cost, dues that are never chased, stock that goes missing, and bills edited after they were sent. The system checks for these every day and shows them on one screen.</p></details>
+   <details><summary>How much does it cost?</summary><p>It depends on what you need. After a free visit we give you one fixed price, so there are no surprises. There is no yearly per-user licence fee.</p></details>
+   <details><summary>What happens to our existing records?</summary><p>We move your customers, items, balances and open bills into the new system and show you the totals match before you switch.</p></details>
+   <details><summary>Will my staff be able to use it?</summary><p>Yes. We train them on your own data, in the language they work in. Each person sees only the screens they need.</p></details>
+   <details><summary>How long does it take?</summary><p>A focused setup usually takes a few weeks. The exact timeline is in your plan.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="contact">
+ <div class="wrap cta">
+  <div>
+   <h2>Let's find out where your money is going.</h2>
+   <p class="lead" style="color:#c6d1e4">Tell us what takes your team the most time. We will visit, understand how you work, and show you where the system can save you money. Free of charge.</p>
+   <div class="acts"><a class="btn" href="tel:+919790900550">Call 97909 00550</a><a class="btn line" href="https://wa.me/919790900550?text=Hi%2C%20I%20would%20like%20a%20free%20visit%20from%20J3.">WhatsApp</a></div>
+  </div>
+  <div class="card">
+   <div><span>Contact</span>Sanjana Jammigumpala, Director</div>
+   <div><span>Phone</span><a href="tel:+919790900550">+91 97909 00550</a></div>
+   <div><span>Email</span><a href="mailto:info@j3ms.in">info@j3ms.in</a></div>
+   <div><span>Office</span>No. 9, Babu Jagan Street, Balavinayagar Nagar, Arumbakkam, Chennai 600106</div>
+  </div>
+ </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 J3 Management Services Private Limited · GSTIN 33AAHCJ0373K1ZK · MSME registered</span><span>Odoo is a trademark of Odoo S.A. J3 is an independent implementer.</span></div></footer>
+
+<script>
+{
+const stories=[
+ {ind:"Furniture manufacturer",t:"From enquiry to delivery, in one system",b:"Sales, design, factory and purchase each kept their own sheets. Prices were visible to everyone.",a:"Every order tracked from the first visit to final handover. Salaries worked out from attendance.",r:"Factory staff see their work, <b>not the prices</b>."},
+ {ind:"Food brand with outlets",t:"Stock and sales that finally match",b:"Stock in outlets and the warehouse never matched the sales figures. Month-end took days.",a:"Inventory and shop billing in one system across outlets, wholesale and online.",r:"<b>One daily dashboard</b> of stock, sales and collections."},
+ {ind:"Engineering contractor",t:"Projects, service calls and staff together",b:"Quotations, projects, service contracts and HR were spread across separate tools and an old system.",a:"Every quotation becomes a project, and service visits are tracked against contracts.",r:"<b>200+ staff</b> on one system, old records moved across."},
+ {ind:"Window and door manufacturer",t:"Sales the owners can see at a glance",b:"Each salesperson kept their own leads. Management had no single view.",a:"All enquiries and orders in one place, with live sales reports.",r:"<b>No more lost leads</b> when a salesperson leaves."},
+ {ind:"Trading and interiors company",t:"Same system, without the yearly licence",b:"The business paid a yearly per-user subscription for its software.",a:"Everything they used rebuilt on the free edition, with GST e-invoicing and WhatsApp messages added.",r:"<b>Yearly subscription ended</b>."},
+ {ind:"Customer support team",t:"Years of customer history, moved safely",b:"Tickets, emails, attachments and customer ratings had to move to a new system and server.",a:"Everything moved in tested runs, with outgoing emails switched off during the move.",r:"<b>414 ratings moved, 0 failed.</b> No customer emailed by mistake."}
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rich=s=>esc(s).replace(/&lt;(\/?)b&gt;/g,"<$1b>");
+document.getElementById("stories").innerHTML=stories.map(s=>`<article class="story"><div class="ind">${esc(s.ind)}</div><h3>${esc(s.t)}</h3><dl><dt>Problem</dt><dd>${esc(s.b)}</dd><dt>What we built</dt><dd>${esc(s.a)}</dd></dl><div class="res"><div>${rich(s.r)}</div></div></article>`).join("");
+}
+{
+/* One entry per demo database. ready:false hides a demo that is still being prepared. */
+const DEMOS=[
+ {db:"j3demo",ready:true,ic:"🏭",t:"Manufacturing",co:"Sample packaging manufacturer",p:["Owner dashboard: sales, cash and stock on one screen","Money-leak check on the same screen","Production, stock, purchase and GST bills"],tr:"Open the <b>Owner Dashboard</b>, then click any leak box. Or make a quotation with a 15% discount and try to confirm it."},
+ {db:"j3services",ready:true,ic:"👥",t:"Services, HR and payroll",co:"Sample after-sales service company, 3 cities",p:["Hiring, joining, probation and exit","Attendance, leave and approvals","Salary from attendance, with PF, ESI and PT"],tr:"Open <b>Employees</b>, then look at attendance, leave and payslips."},
+ {db:"j3trading",ready:true,ic:"🚚",t:"Trading and distribution",co:"Sample building materials distributor",p:["Enquiries and follow-up reminders","Quote, order, delivery and bill, with credit limits","Who owes what, oldest first"],tr:"Open <b>CRM</b> to see the enquiry pipeline, then <b>Invoicing</b> for overdue customers."},
+ {db:"j3food",ready:true,ic:"🍽️",t:"Restaurant",co:"Sample family restaurant, dine-in and takeaway",p:["Table-wise billing on a tablet or touch screen","Orders sent straight to the kitchen screen","Daily sales by dish, cash, UPI and card"],tr:"Open <b>Point of Sale</b>, open the register, pick a table and add dishes."},
+ {db:"j3retail",ready:true,ic:"🛍️",t:"Retail store",co:"Sample clothing and footwear store",p:["Fast barcode billing at the counter","Stock by size and colour, with low-stock alerts","Daily sales and GST"],tr:"Open <b>Point of Sale</b>, add an item and give it a 25% discount. The manager PIN for the demo is <b>1234</b>."},
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const grid=document.getElementById("demo-grid");
+const err=document.getElementById("demo-err");
+const WA="https://wa.me/919790900550?text="+encodeURIComponent("Hi, I'd like to try the J3 live demos.");
+let base=null;
+const cards=[];
+for(const d of DEMOS.filter(d=>d.ready)){
+ const b=document.createElement("button");
+ b.className="demo busy";b.type="button";
+ b.innerHTML=`<div class="ic" aria-hidden="true">${d.ic}</div><h3>${esc(d.t)}</h3><div class="co">${esc(d.co)}</div><ul>${d.p.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><div class="try">Try this: ${d.tr}</div><span class="go">Open demo →</span>`;
+ b.onclick=()=>{ if(base){ location.href=base+"/start?open="+encodeURIComponent(d.db); } else { window.open(WA,"_blank","noopener"); } };
+ grid.appendChild(b); cards.push(b);
+}
+grid.insertAdjacentHTML("beforeend",`<div class="demo next"><div class="ic" aria-hidden="true">💬</div><h3>Your business next?</h3><p>Tell us how you work. We'll set up a demo with your own items and show you where money may be slipping.</p><a class="go" href="#contact">Talk to us →</a></div>`);
+function offline(){
+ base=null;
+ cards.forEach(c=>{c.classList.remove("busy");c.querySelector(".go").textContent="Ask us to switch it on →";});
+ err.innerHTML='The live demos are switched off right now. <a href="'+WA+'" target="_blank" rel="noopener">Message us on WhatsApp</a> and we\'ll switch them on for you.';
+ err.style.display="block";
+}
+/* The demos run on our own server behind a tunnel whose address can change; demo-link.json holds the current one. */
+fetch("demo-link.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{
+ const url=(j.url||"").replace(/\/+$/,""); if(!url) return offline();
+ const img=new Image(); let done=false;
+ const t=setTimeout(()=>{ if(!done){done=true;offline();} },10000);
+ img.onload=()=>{ if(done)return; done=true; clearTimeout(t); base=url; cards.forEach(c=>c.classList.remove("busy")); };
+ img.onerror=()=>{ if(done)return; done=true; clearTimeout(t); offline(); };
+ img.src=url+"/j3_launcher/static/site/img/leaks.webp?ping="+Date.now();
+}).catch(offline);
+}
+</script>
+</body>
+</html>
